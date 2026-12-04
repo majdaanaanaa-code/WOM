@@ -1,0 +1,38 @@
+2026-10-20 08:14:02 INFO  OrderManager - Database connection established
+ 
+2026-10-20 08:15:11 INFO  OrderManager - Search orders started
+ 
+2026-10-20 08:15:37 WARN  OrderManager - Query execution time: 26142 ms
+ 
+2026-10-20 08:15:37 WARN  OrderManager - Slow query detected
+ 
+2026-10-20 08:15:40 INFO  OrderManager - Search orders completed
+ 
+2026-10-20 08:17:03 INFO  OrderManager - Search orders started
+2026-10-20 08:14:02 INFO  OrderManager - Database connection established
+ 
+2026-10-20 08:15:11 INFO  OrderManager - Search orders started
+ 
+2026-10-20 08:15:37 WARN  OrderManager - Query execution time: 26142 ms
+ 
+2026-10-20 08:15:37 WARN  OrderManager - Slow query detected
+ 
+2026-10-20 08:15:40 INFO  OrderManager - Search orders completed
+ 
+2026-10-20 08:17:03 INFO  OrderManager - Search orders started
+ 
+2026-10-20 08:17:22 WARN  OrderManager - Query execution time: 18734 ms
+ 
+2026-10-20 08:17:22 WARN  OrderManager - Slow query detected
+ 
+2026-10-20 08:20:15 INFO  OrderManager - Search orders started
+ 
+2026-10-20 08:20:16 INFO  OrderManager - Query execution time: 843 ms
+ 
+2026-10-20 08:20:16 INFO  OrderManager - Search orders completed
+ 
+2026-10-20 08:24:41 INFO  OrderManager - Search orders started
+ 
+2026-10-20 08:25:09 WARN  OrderManager - Query execution time: 27791 ms
+ 
+2026-10-20 08:25:09 WARN  OrderManager - Slow query detected
